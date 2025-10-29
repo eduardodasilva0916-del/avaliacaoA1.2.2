@@ -1,0 +1,32 @@
+API ESCOLHIDA — Brasil API
+https://brasilapi.com.br/
+
+URL base da API
+https://brasilapi.com.br/api/
+
+Buscar informações gerais
+https://brasilapi.com.br/api/cep/v1/89010000
+
+CHAMADA SEM FILTRO: Listar todos os Bancos
+   URL: https://brasilapi.com.br/api/banks/v1
+
+CHAMADA SEM FILTRO: Status do Sistema
+   URL: https://brasilapi.com.br/api/status/v1
+
+CHAMADA COM FILTRO (CEP): Consultar Endereço por CEP
+   URL: https://brasilapi.com.br/api/cep/v1/{cep}
+
+CHAMADA COM FILTRO (Ano): Listar Feriados Nacionais
+   URL: https://brasilapi.com.br/api/feriados/v1/{ano}
+
+CHAMADA COM FILTRO (Ticker): Dados da Bolsa B3
+   URL: https://brasilapi.com.br/api/b3/companystock/v1/{ticker}
+
+CHAMADA COM FILTRO (DDD): Consultar Código de Área
+   URL: https://brasilapi.com.br/api/ddd/v1/{ddd}
+
+CHAMADA COM FILTRO (NCM): Consultar Classificação Fiscal
+   URL: https://brasilapi.com.br/api/ncm/v1/{codigo}
+
+CHAMADA COM FILTROS MÚLTIPLOS (Estado, Cidade): Buscar CEPs por Endereço
+   URL: https://brasilapi.com.br/api/cep/v2/{estado}/{cidade}/{rua}
